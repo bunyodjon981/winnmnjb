@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">WinDesk</string>
+    <string name="setup_title">Tizim arxitekturasini tanlang</string>
+    <string name="setup_subtitle">Telefonni haqiqiy Windows ish stoliga aylantirish uchun 32-bit yoki 64-bit muhitni tanlang. Keyingi kirishlarda tizim avtomatik ochiladi.</string>
+    <string name="arch_32_title">32-bit (x86)</string>
+    <string name="arch_32_desc">Tezkor, yengil muhit. Klassik x86 .EXE dasturlar va kam operativ xotira uchun mos.</string>
+    <string name="arch_64_title">64-bit (x64)</string>
+    <string name="arch_64_desc">To\'liq quvvatli zamonaviy muhit. Ham 64-bit, ham 32-bit .EXE dasturlarni qo\'llab-quvvatlaydi.</string>
+    <string name="btn_boot_windows">Windowsni ochish</string>
+    <string name="boot_loading">Tizim yuklanmoqda...</string>
+    <string name="boot_preparing_disk">128 GB virtual disk va fayl tizimi tayyorlanmoqda...</string>
+    <string name="start_search_hint">Dasturlar, .EXE fayllar va hujjatlarni qidiring...</string>
+    <string name="exit_to_android">Chiqish (Android)</string>
+    <string name="restart_windows">Qayta yuklash</string>
+</resources>

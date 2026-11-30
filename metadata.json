@@ -1,0 +1,6 @@
+{
+  "name": "WinDesk",
+  "description": "32-bit va 64-bit Windows ish stoli muhiti, ko'p oynali fayl menejeri, 128 GB virtual disk va haqiqiy .EXE PE fayl o'quvchi launcher.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
